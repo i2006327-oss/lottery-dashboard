@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T00:30:02+08:00",
+  "generated_at": "2026-12-04T19:00:03+08:00",
   "games": [
     {
       "game_id": "cash539",
@@ -14,7 +14,7 @@
         "週六"
       ],
       "status": "ok",
-      "generated_at": "2026-12-04T00:30:02+08:00",
+      "generated_at": "2026-12-04T19:00:03+08:00",
       "data_cutoff": "20261203",
       "next_draw": {
         "date": "20261204",
@@ -700,8 +700,8 @@
         "note": "重播研究，非前瞻"
       },
       "pipeline": {
-        "last_run": "2026-12-04T00:10:01+08:00",
-        "stage": "predraw",
+        "last_run": "2026-12-04T18:30:00+08:00",
+        "stage": "check",
         "status": "ok"
       },
       "purchase": {
@@ -741,24 +741,32 @@
         "status": "ok",
         "month": "202612",
         "monthly": {
-          "periods": 2,
-          "cost": 100.0,
+          "periods": 3,
+          "cost": 150.0,
           "gross_return": 0.0,
           "net_return": 0.0,
-          "profit": -100.0,
+          "profit": -150.0,
           "pending_periods": 0,
           "pending_cost": 0.0
         },
         "all_time": {
-          "periods": 58,
-          "cost": 9050.0,
+          "periods": 59,
+          "cost": 9100.0,
           "gross_return": 5600.0,
           "net_return": 5600.0,
-          "profit": -3450.0,
+          "profit": -3500.0,
           "pending_periods": 0,
           "pending_cost": 0.0
         },
         "recent": [
+          {
+            "date": "20261203",
+            "source": "sealed",
+            "cost": 50.0,
+            "pending": false,
+            "gross": 0.0,
+            "net": 0.0
+          },
           {
             "date": "20261202",
             "source": "sealed",
@@ -910,18 +918,10 @@
             "pending": false,
             "gross": 0.0,
             "net": 0.0
-          },
-          {
-            "date": "20261105",
-            "source": "sealed",
-            "cost": 50.0,
-            "pending": false,
-            "gross": 0.0,
-            "net": 0.0
           }
         ],
-        "monthly_used_units": 4,
-        "monthly_remaining_units": 40
+        "monthly_used_units": 6,
+        "monthly_remaining_units": 38
       },
       "promotions": {
         "status": "unavailable",
@@ -1015,7 +1015,7 @@
       ],
       "special_label": "第二區",
       "status": "ok",
-      "generated_at": "2026-12-04T00:30:02+08:00",
+      "generated_at": "2026-12-04T19:00:03+08:00",
       "data_cutoff": "20261203",
       "next_draw": {
         "date": "20261207",
@@ -2613,8 +2613,8 @@
         "note": "無可安全公開且附截止日的指標"
       },
       "pipeline": {
-        "last_run": "2026/12/03 22:13:37.31",
-        "stage": "開獎後更新",
+        "last_run": "2026/12/04  6:30:03.33",
+        "stage": "延遲重試",
         "status": "ok"
       },
       "powerlotto_research": {
@@ -2780,7 +2780,7 @@
       ],
       "special_label": "特別號",
       "status": "ok",
-      "generated_at": "2026-12-04T00:30:02+08:00",
+      "generated_at": "2026-12-04T19:00:03+08:00",
       "data_cutoff": "20261201",
       "next_draw": {
         "date": "20261204",
@@ -4311,7 +4311,7 @@
       ],
       "special_label": "特別號",
       "status": "ok",
-      "generated_at": "2026-12-04T00:30:02+08:00",
+      "generated_at": "2026-12-04T19:00:03+08:00",
       "data_cutoff": "20261203",
       "next_draw": {
         "date": "20261205",
@@ -4760,7 +4760,7 @@
         "cutoff": "20261203"
       },
       "pipeline": {
-        "last_run": "2026-12-03T22:00:20.729825+08:00",
+        "last_run": "2026-12-04T10:07:47.733417+08:00",
         "stage": "production",
         "status": "ok"
       }
@@ -4773,7 +4773,7 @@
         "每日"
       ],
       "status": "ok",
-      "generated_at": "2026-12-04T00:30:02+08:00",
+      "generated_at": "2026-12-04T19:00:03+08:00",
       "data_cutoff": "20261203",
       "next_draw": null,
       "latest_draw": null,
