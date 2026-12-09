@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T19:00:03+08:00",
+  "generated_at": "2026-12-09T22:00:02+08:00",
   "games": [
     {
       "game_id": "cash539",
@@ -14,7 +14,7 @@
         "週六"
       ],
       "status": "ok",
-      "generated_at": "2026-12-09T19:00:03+08:00",
+      "generated_at": "2026-12-09T22:00:02+08:00",
       "data_cutoff": "20261208",
       "next_draw": {
         "date": "20261209",
@@ -756,9 +756,9 @@
         "note": "重播研究，非前瞻"
       },
       "pipeline": {
-        "last_run": "2026-12-09T18:30:01+08:00",
-        "stage": "check",
-        "status": "ok"
+        "last_run": "2026-12-09T21:35:00+08:00",
+        "stage": "postdraw",
+        "status": "failed"
       },
       "purchase": {
         "date": "20261209",
@@ -984,7 +984,9 @@
         "cutoff": "20261209",
         "activities": []
       },
-      "alerts": [],
+      "alerts": [
+        "pipeline_failed"
+      ],
       "paper_league_f": {
         "status": "ok",
         "latest": {
@@ -1071,7 +1073,7 @@
       ],
       "special_label": "第二區",
       "status": "ok",
-      "generated_at": "2026-12-09T19:00:03+08:00",
+      "generated_at": "2026-12-09T22:00:02+08:00",
       "data_cutoff": "20261207",
       "next_draw": {
         "date": "20261210",
@@ -2825,7 +2827,7 @@
       ],
       "special_label": "特別號",
       "status": "ok",
-      "generated_at": "2026-12-09T19:00:03+08:00",
+      "generated_at": "2026-12-09T22:00:02+08:00",
       "data_cutoff": "20261208",
       "next_draw": {
         "date": "20261211",
@@ -4382,7 +4384,7 @@
       ],
       "special_label": "特別號",
       "status": "ok",
-      "generated_at": "2026-12-09T19:00:03+08:00",
+      "generated_at": "2026-12-09T22:00:02+08:00",
       "data_cutoff": "20261208",
       "next_draw": {
         "date": "20261210",
@@ -4848,7 +4850,7 @@
         "每日"
       ],
       "status": "ok",
-      "generated_at": "2026-12-09T19:00:03+08:00",
+      "generated_at": "2026-12-09T22:00:02+08:00",
       "data_cutoff": "20261208",
       "next_draw": null,
       "latest_draw": null,
