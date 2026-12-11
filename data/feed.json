@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T22:00:02+08:00",
+  "generated_at": "2026-12-11T23:00:02+08:00",
   "games": [
     {
       "game_id": "cash539",
@@ -14,121 +14,37 @@
         "週六"
       ],
       "status": "ok",
-      "generated_at": "2026-12-11T22:00:02+08:00",
-      "data_cutoff": "20261210",
+      "generated_at": "2026-12-11T23:00:02+08:00",
+      "data_cutoff": "20261211",
       "next_draw": {
-        "date": "20261211",
+        "date": "20261212",
         "period": null,
-        "sealed": true,
-        "tracks": [
-          {
-            "name": "正式 C2J2",
-            "role": "formal",
-            "tickets": [
-              [
-                12,
-                17,
-                22,
-                30,
-                32
-              ],
-              [
-                9,
-                19,
-                31,
-                33,
-                38
-              ]
-            ],
-            "cost": 100
-          },
-          {
-            "name": "高ANY觀察",
-            "role": "observe",
-            "tickets": [
-              [
-                9,
-                12,
-                19,
-                33,
-                38
-              ],
-              [
-                17,
-                22,
-                30,
-                32,
-                39
-              ]
-            ],
-            "cost": 100
-          },
-          {
-            "name": "樂合二合",
-            "role": "lehe_2he",
-            "tickets": [
-              [
-                5,
-                23
-              ],
-              [
-                1,
-                21
-              ],
-              [
-                8,
-                9
-              ],
-              [
-                10,
-                14
-              ],
-              [
-                17,
-                18
-              ],
-              [
-                22,
-                24
-              ],
-              [
-                26,
-                30
-              ],
-              [
-                37,
-                38
-              ]
-            ],
-            "cost": 200,
-            "bet_type": "2he",
-            "copies": 1
-          }
-        ],
-        "total_cost": 300,
-        "state": "ready",
-        "expected_at": null
+        "sealed": false,
+        "tracks": [],
+        "state": "scheduled",
+        "expected_at": "20261212 00:10",
+        "total_cost": 0
       },
       "latest_draw": {
-        "date": "20261210",
+        "date": "20261211",
         "period": null,
         "numbers": [
-          2,
-          14,
-          30,
-          32,
-          39
+          28,
+          29,
+          31,
+          36,
+          37
         ],
         "settlements": [
           {
             "track": "正式 C2J2",
             "role": "formal",
             "hits": [
-              1,
-              0
+              0,
+              1
             ],
             "hit_numbers": [
-              39
+              31
             ],
             "payout": 0,
             "cost": 100,
@@ -138,17 +54,13 @@
             "track": "高ANY觀察",
             "role": "observe",
             "hits": [
-              2,
-              1
+              0,
+              0
             ],
-            "hit_numbers": [
-              30,
-              32,
-              39
-            ],
-            "payout": 50,
+            "hit_numbers": [],
+            "payout": 0,
             "cost": 100,
-            "net_payout": 50.0
+            "net_payout": 0.0
           },
           {
             "track": "樂合二合",
@@ -164,6 +76,56 @@
         ]
       },
       "recent": [
+        {
+          "date": "20261211",
+          "period": null,
+          "numbers": [
+            28,
+            29,
+            31,
+            36,
+            37
+          ],
+          "settlements": [
+            {
+              "track": "正式 C2J2",
+              "role": "formal",
+              "hits": [
+                0,
+                1
+              ],
+              "hit_numbers": [
+                31
+              ],
+              "payout": 0,
+              "cost": 100,
+              "net_payout": 0.0
+            },
+            {
+              "track": "高ANY觀察",
+              "role": "observe",
+              "hits": [
+                0,
+                0
+              ],
+              "hit_numbers": [],
+              "payout": 0,
+              "cost": 100,
+              "net_payout": 0.0
+            },
+            {
+              "track": "樂合二合",
+              "role": "lehe_2he",
+              "hits": [
+                0
+              ],
+              "hit_numbers": [],
+              "payout": 0,
+              "cost": 200,
+              "net_payout": 0.0
+            }
+          ]
+        },
         {
           "date": "20261210",
           "period": null,
@@ -631,59 +593,6 @@
               "net_payout": 0.0
             }
           ]
-        },
-        {
-          "date": "20261130",
-          "period": null,
-          "numbers": [
-            15,
-            29,
-            31,
-            32,
-            36
-          ],
-          "settlements": [
-            {
-              "track": "正式 C2J2",
-              "role": "formal",
-              "hits": [
-                2,
-                0
-              ],
-              "hit_numbers": [
-                15,
-                32
-              ],
-              "payout": 50,
-              "cost": 100,
-              "net_payout": 50.0
-            },
-            {
-              "track": "高ANY觀察",
-              "role": "observe",
-              "hits": [
-                0,
-                1
-              ],
-              "hit_numbers": [
-                32
-              ],
-              "payout": 0,
-              "cost": 100,
-              "net_payout": 0.0
-            },
-            {
-              "track": "樂合二合",
-              "role": "lehe_2he",
-              "hits": [
-                0
-              ],
-              "hit_numbers": [],
-              "payout": 0,
-              "cost": 225,
-              "net_payout": 0.0
-            }
-          ]
         }
       ],
       "metrics": {
@@ -754,42 +663,106 @@
         "note": "重播研究，非前瞻"
       },
       "pipeline": {
-        "last_run": "2026-12-11T21:35:00+08:00",
+        "last_run": "2026-12-11T22:35:02+08:00",
         "stage": "postdraw",
-        "status": "failed"
+        "status": "ok"
       },
       "purchase": {
-        "date": "20261211",
-        "status": "buy",
-        "tracks": [
-          {
-            "name": "二合",
-            "track": "lehe_2he",
-            "count": 2,
-            "pairs": [
-              [
-                5,
-                23
-              ],
-              [
-                1,
-                21
-              ]
+        "date": "20261212",
+        "status": "pending",
+        "tracks": [],
+        "paper_only": [],
+        "total_amount": null,
+        "monthly_profit": null,
+        "loss_limit": null,
+        "expected_at": "20261212 00:10",
+        "preview": {
+          "target": "20261212",
+          "preview": true,
+          "source_draw": {
+            "date": "20261211",
+            "numbers": [
+              28,
+              29,
+              31,
+              36,
+              37
+            ]
+          },
+          "pairs": [
+            [
+              15,
+              31
             ],
-            "amount": 50.0,
-            "copies": 1
-          }
-        ],
-        "paper_only": [
-          "formal",
-          "high_any"
-        ],
-        "total_amount": 50.0,
-        "monthly_profit": -400.0,
-        "loss_limit": 6000.0,
-        "monthly_used_units": 16,
-        "monthly_remaining_units": 28,
-        "monthly_stopped_after_hit": false
+            [
+              2,
+              32
+            ],
+            [
+              9,
+              10
+            ],
+            [
+              12,
+              13
+            ],
+            [
+              16,
+              19
+            ],
+            [
+              23,
+              24
+            ],
+            [
+              29,
+              33
+            ],
+            [
+              35,
+              36
+            ],
+            [
+              15,
+              38
+            ]
+          ],
+          "buy_pairs": [
+            [
+              15,
+              31
+            ],
+            [
+              2,
+              32
+            ]
+          ],
+          "copies": 1,
+          "drag_counts": {
+            "2": 1,
+            "9": 1,
+            "10": 1,
+            "12": 1,
+            "13": 1,
+            "15": 2,
+            "16": 1,
+            "19": 1,
+            "23": 1,
+            "24": 1,
+            "29": 1,
+            "31": 2,
+            "32": 2,
+            "33": 1,
+            "35": 1,
+            "36": 1,
+            "38": 1
+          },
+          "planned_status": "buy",
+          "planned_amount": 50,
+          "prize_per_pair_twd": 1125,
+          "note": "預覽，非正式推薦；正式推薦包於開獎日 00:10 產生，入帳以正式推薦包為準",
+          "generated_at": "2026-12-11T22:35:18+08:00"
+        }
       },
       "actual_pnl": {
         "status": "ok",
@@ -982,83 +955,11 @@
         "cutoff": "20261211",
         "activities": []
       },
-      "alerts": [
-        "pipeline_failed"
-      ],
+      "alerts": [],
       "paper_league_f": {
-        "status": "ok",
-        "latest": {
-          "target": "20261211",
-          "method_top4": {
-            "v4": [
-              23,
-              5,
-              21,
-              1
-            ],
-            "hot30": [
-              32,
-              30,
-              39,
-              20
-            ],
-            "last_plus_hot": [
-              32,
-              30,
-              39,
-              14
-            ]
-          },
-          "resonance_numbers": [
-            30,
-            32,
-            39
-          ],
-          "pairs": [
-            [
-              5,
-              23
-            ],
-            [
-              1,
-              21
-            ]
-          ],
-          "removed_pairs": [],
-          "winning_bets": null
-        },
-        "editions": [
-          {
-            "edition": "5",
-            "first_half": {
-              "periods": 6,
-              "groups": 5,
-              "winning_bets": 0,
-              "cost": 125,
-              "payout": 0,
-              "roi_percent": 0.0,
-              "single_tail_p": 1.0
-            },
-            "second_half": {
-              "periods": 6,
-              "groups": 2,
-              "winning_bets": 0,
-              "cost": 50,
-              "payout": 0,
-              "roi_percent": 0.0,
-              "single_tail_p": 1.0
-            },
-            "total": {
-              "periods": 12,
-              "groups": 7,
-              "winning_bets": 0,
-              "cost": 175,
-              "payout": 0,
-              "roi_percent": 0.0,
-              "single_tail_p": 1.0
-            }
-          }
-        ]
+        "status": "unavailable",
+        "latest": null,
+        "editions": []
       }
     },
     {
@@ -1071,7 +972,7 @@
       ],
       "special_label": "第二區",
       "status": "ok",
-      "generated_at": "2026-12-11T22:00:02+08:00",
+      "generated_at": "2026-12-11T23:00:02+08:00",
       "data_cutoff": "20261210",
       "next_draw": {
         "date": "20261214",
@@ -2838,10 +2739,10 @@
       ],
       "special_label": "特別號",
       "status": "ok",
-      "generated_at": "2026-12-11T22:00:02+08:00",
-      "data_cutoff": "20261208",
+      "generated_at": "2026-12-11T23:00:02+08:00",
+      "data_cutoff": "20261211",
       "next_draw": {
-        "date": "20261211",
+        "date": "20261215",
         "period": null,
         "sealed": true,
         "total_cost": 300,
@@ -2860,8 +2761,12 @@
                 35
               ],
               [
+                8,
+                25
+              ],
+              [
                 32,
-                41
+                40
               ],
               [
                 15,
@@ -2880,16 +2785,8 @@
                 4
               ],
               [
-                20,
-                47
-              ],
-              [
-                9,
-                26
-              ],
-              [
-                12,
-                40
+                30,
+                41
               ],
               [
                 33,
@@ -2897,7 +2794,11 @@
               ],
               [
                 14,
-                25
+                47
+              ],
+              [
+                12,
+                39
               ]
             ],
             "cost": 300
@@ -2907,17 +2808,17 @@
         "expected_at": null
       },
       "latest_draw": {
-        "date": "20261208",
+        "date": "20261211",
         "period": null,
         "numbers": [
-          7,
-          12,
-          13,
-          40,
-          44,
-          45
+          8,
+          21,
+          25,
+          39,
+          48,
+          49
         ],
-        "special": 33,
+        "special": 38,
         "settlements": [
           {
             "track": "49樂合二合",
@@ -2934,6 +2835,33 @@
         "settlement_status": "settled"
       },
       "recent": [
+        {
+          "date": "20261211",
+          "period": null,
+          "numbers": [
+            8,
+            21,
+            25,
+            39,
+            48,
+            49
+          ],
+          "special": 38,
+          "settlements": [
+            {
+              "track": "49樂合二合",
+              "role": "lehe_2he",
+              "hits": [
+                0
+              ],
+              "hit_numbers": [],
+              "winning_pairs": [],
+              "payout": 0,
+              "cost": 300
+            }
+          ],
+          "settlement_status": "settled"
+        },
         {
           "date": "20261208",
           "period": null,
@@ -3186,33 +3114,6 @@
             }
           ],
           "settlement_status": "settled"
-        },
-        {
-          "date": "20261106",
-          "period": null,
-          "numbers": [
-            5,
-            9,
-            26,
-            32,
-            41,
-            48
-          ],
-          "special": 23,
-          "settlements": [
-            {
-              "track": "49樂合二合",
-              "role": "lehe_2he",
-              "hits": [
-                0
-              ],
-              "hit_numbers": [],
-              "winning_pairs": [],
-              "payout": 0,
-              "cost": 300
-            }
-          ],
-          "settlement_status": "settled"
         }
       ],
       "metrics": {
@@ -3242,10 +3143,10 @@
           "any": 0.1255,
           "gross_roi": 0.521
         },
-        "note": "官方固定獎（不含浮動獎與加碼）；歷史重播非前瞻證據；前瞻帳本已結算 19 期（n<30 不足評估）；隨機基準為同結構隨機選號"
+        "note": "官方固定獎（不含浮動獎與加碼）；歷史重播非前瞻證據；前瞻帳本已結算 20 期（n<30 不足評估）；隨機基準為同結構隨機選號"
       },
       "pipeline": {
-        "last_run": "2026/12/08 22:52:00",
+        "last_run": "2026/12/11 22:41:34",
         "stage": "大樂透 Hermes 排程",
         "status": "ok"
       },
@@ -3255,17 +3156,17 @@
             "id": "top12_event_driven_300",
             "name": "主力推薦",
             "role": "main",
-            "draws": 19,
-            "cost": 5700,
+            "draws": 20,
+            "cost": 6000,
             "payout": 2500,
-            "roi": 0.43859649122807015,
+            "roi": 0.4166666666666667,
             "winning_draws": 2
           },
           {
             "id": "shadow_drag14_excltail",
             "name": "drag14_excltail",
             "role": "shadow",
-            "draws": 5,
+            "draws": 6,
             "cost": 250,
             "payout": 0,
             "roi": 0.0,
@@ -3275,7 +3176,7 @@
             "id": "shadow_drag14_excltail_relabel",
             "name": "drag14_excltail_relabel",
             "role": "shadow",
-            "draws": 5,
+            "draws": 6,
             "cost": 250,
             "payout": 0,
             "roi": 0.0,
@@ -3285,8 +3186,8 @@
             "id": "shadow_drag14_inter",
             "name": "1 期×4 期共同號二合",
             "role": "shadow",
-            "draws": 8,
-            "cost": 750,
+            "draws": 9,
+            "cost": 825,
             "payout": 0,
             "roi": 0.0,
             "winning_draws": 0
@@ -3295,8 +3196,8 @@
             "id": "shadow_drag14_inter_relabel",
             "name": "1 期×4 期（隨機對照）",
             "role": "shadow",
-            "draws": 8,
-            "cost": 750,
+            "draws": 9,
+            "cost": 825,
             "payout": 0,
             "roi": 0.0,
             "winning_draws": 0
@@ -3305,100 +3206,100 @@
             "id": "shadow_drag3_ge4_12P",
             "name": "三期拖牌二合",
             "role": "shadow",
-            "draws": 8,
-            "cost": 2400,
-            "payout": 0,
-            "roi": 0.0,
-            "winning_draws": 0
+            "draws": 9,
+            "cost": 2700,
+            "payout": 1250,
+            "roi": 0.46296296296296297,
+            "winning_draws": 1
           },
           {
             "id": "shadow_drag3_ge4_relabel_12P",
             "name": "三期拖牌（隨機對照）",
             "role": "shadow",
-            "draws": 8,
-            "cost": 2400,
+            "draws": 9,
+            "cost": 2700,
             "payout": 1250,
-            "roi": 0.5208333333333334,
+            "roi": 0.46296296296296297,
             "winning_draws": 1
           },
           {
             "id": "shadow_drag_fill_v1",
             "name": "拖牌補滿 6 注",
             "role": "shadow",
-            "draws": 16,
-            "cost": 4800,
+            "draws": 17,
+            "cost": 5100,
             "payout": 2400,
-            "roi": 0.5,
+            "roi": 0.47058823529411764,
             "winning_draws": 6
           },
           {
             "id": "shadow_drag_main_v1",
             "name": "拖牌正票",
             "role": "shadow",
-            "draws": 16,
-            "cost": 3200,
+            "draws": 17,
+            "cost": 3400,
             "payout": 800,
-            "roi": 0.25,
+            "roi": 0.23529411764705882,
             "winning_draws": 2
           },
           {
             "id": "shadow_event_driven",
             "name": "事件驅動（影子）",
             "role": "shadow",
-            "draws": 17,
-            "cost": 5100,
+            "draws": 18,
+            "cost": 5400,
             "payout": 2500,
-            "roi": 0.49019607843137253,
+            "roi": 0.46296296296296297,
             "winning_draws": 2
           },
           {
             "id": "shadow_pairs_only_12P",
             "name": "排名二合 12 組",
             "role": "shadow",
-            "draws": 17,
-            "cost": 5100,
+            "draws": 18,
+            "cost": 5400,
             "payout": 2500,
-            "roi": 0.49019607843137253,
+            "roi": 0.46296296296296297,
             "winning_draws": 2
           },
           {
             "id": "shadow_random_2L8P",
             "name": "隨機 2 正票＋8 二合（對照）",
             "role": "shadow",
-            "draws": 17,
-            "cost": 5100,
+            "draws": 18,
+            "cost": 5400,
             "payout": 1650,
-            "roi": 0.3235294117647059,
+            "roi": 0.3055555555555556,
             "winning_draws": 2
           },
           {
             "id": "shadow_random_pairs_12P",
             "name": "隨機二合 12 組（對照）",
             "role": "shadow",
-            "draws": 17,
-            "cost": 5100,
+            "draws": 18,
+            "cost": 5400,
             "payout": 6250,
-            "roi": 1.2254901960784315,
+            "roi": 1.1574074074074074,
             "winning_draws": 5
           },
           {
             "id": "shadow_top12_inside",
             "name": "舊配置",
             "role": "shadow",
-            "draws": 17,
-            "cost": 5100,
+            "draws": 18,
+            "cost": 5400,
             "payout": 1650,
-            "roi": 0.3235294117647059,
+            "roi": 0.3055555555555556,
             "winning_draws": 2
           },
           {
             "id": "shadow_unpopular_2L8P",
             "name": "冷門化 2 正票＋8 二合",
             "role": "shadow",
-            "draws": 17,
-            "cost": 5100,
+            "draws": 18,
+            "cost": 5400,
             "payout": 1650,
-            "roi": 0.3235294117647059,
+            "roi": 0.3055555555555556,
             "winning_draws": 2
           }
         ],
@@ -3417,8 +3318,12 @@
                 35
               ],
               [
+                8,
+                25
+              ],
+              [
                 32,
-                41
+                40
               ],
               [
                 15,
@@ -3437,16 +3342,8 @@
                 4
               ],
               [
-                20,
-                47
-              ],
-              [
-                9,
-                26
-              ],
-              [
-                12,
-                40
+                30,
+                41
               ],
               [
                 33,
@@ -3454,7 +3351,11 @@
               ],
               [
                 14,
-                25
+                47
+              ],
+              [
+                12,
+                39
               ]
             ],
             "cost": 300
@@ -3463,15 +3364,25 @@
             "id": "shadow_drag14_excltail",
             "name": "drag14_excltail",
             "lotto": [],
-            "pairs": [],
-            "cost": 0
+            "pairs": [
+              [
+                15,
+                40
+              ]
+            ],
+            "cost": 25
           },
           {
             "id": "shadow_drag14_excltail_relabel",
             "name": "drag14_excltail_relabel",
             "lotto": [],
-            "pairs": [],
-            "cost": 0
+            "pairs": [
+              [
+                31,
+                41
+              ]
+            ],
+            "cost": 25
           },
           {
             "id": "shadow_drag14_inter",
@@ -3479,19 +3390,11 @@
             "lotto": [],
             "pairs": [
               [
-                8,
-                27
-              ],
-              [
-                8,
-                35
-              ],
-              [
-                27,
-                35
+                15,
+                40
               ]
             ],
-            "cost": 75
+            "cost": 25
           },
           {
             "id": "shadow_drag14_inter_relabel",
@@ -3499,19 +3402,11 @@
             "lotto": [],
             "pairs": [
               [
-                29,
-                43
-              ],
-              [
-                24,
-                43
-              ],
-              [
-                24,
-                29
+                10,
+                27
               ]
             ],
-            "cost": 75
+            "cost": 25
           },
           {
             "id": "shadow_drag3_ge4_12P",
@@ -3520,7 +3415,27 @@
             "pairs": [
               [
                 8,
-                32
+                15
+              ],
+              [
+                8,
+                40
+              ],
+              [
+                15,
+                40
+              ],
+              [
+                8,
+                35
+              ],
+              [
+                15,
+                35
+              ],
+              [
+                35,
+                40
               ],
               [
                 8,
@@ -3528,43 +3443,23 @@
               ],
               [
                 8,
-                35
-              ],
-              [
-                27,
                 32
-              ],
-              [
-                32,
-                35
-              ],
-              [
-                8,
-                11
-              ],
-              [
-                8,
-                15
-              ],
-              [
-                8,
-                25
-              ],
-              [
-                8,
-                40
               ],
               [
                 8,
                 42
               ],
               [
-                11,
-                32
+                15,
+                27
               ],
               [
                 15,
                 32
+              ],
+              [
+                15,
+                42
               ]
             ],
             "cost": 300
@@ -3575,52 +3470,52 @@
             "lotto": [],
             "pairs": [
               [
-                13,
-                15
+                2,
+                12
               ],
               [
-                13,
-                22
+                2,
+                11
               ],
               [
-                13,
-                31
+                11,
+                12
               ],
               [
-                15,
-                22
+                2,
+                29
               ],
               [
-                15,
-                31
+                12,
+                29
               ],
               [
-                13,
-                41
+                11,
+                29
               ],
               [
-                3,
-                13
+                1,
+                2
               ],
               [
-                13,
-                43
+                2,
+                45
               ],
               [
-                13,
-                19
+                2,
+                39
               ],
               [
-                13,
-                38
+                1,
+                12
               ],
               [
-                15,
-                41
+                12,
+                45
               ],
               [
-                3,
-                15
+                12,
+                39
               ]
             ],
             "cost": 300
@@ -3630,51 +3525,51 @@
             "name": "拖牌補滿 6 注",
             "lotto": [
               [
-                8,
-                9,
-                27,
-                35,
-                38,
-                42
-              ],
-              [
-                1,
                 2,
-                4,
-                10,
-                13,
-                15
-              ],
-              [
-                16,
-                18,
-                20,
+                6,
+                15,
                 23,
-                25,
-                26
-              ],
-              [
-                28,
-                32,
-                33,
-                36,
                 40,
-                46
+                43
               ],
               [
                 3,
-                5,
-                19,
-                39,
-                44,
-                45
+                7,
+                8,
+                13,
+                14,
+                21
               ],
               [
-                7,
-                17,
+                24,
+                25,
+                27,
                 29,
+                32,
+                35
+              ],
+              [
+                10,
+                16,
+                42,
+                45,
+                46,
+                49
+              ],
+              [
+                9,
+                12,
+                17,
+                28,
+                30,
+                41
+              ],
+              [
+                18,
+                22,
+                26,
                 31,
-                43,
+                37,
                 47
               ]
             ],
@@ -3686,36 +3581,36 @@
             "name": "拖牌正票",
             "lotto": [
               [
-                8,
-                9,
-                27,
-                35,
-                38,
-                42
-              ],
-              [
-                1,
                 2,
-                4,
-                10,
-                13,
-                15
-              ],
-              [
-                16,
-                18,
-                20,
+                6,
+                15,
                 23,
-                25,
-                26
+                40,
+                43
               ],
               [
-                28,
+                3,
+                7,
+                8,
+                13,
+                14,
+                21
+              ],
+              [
+                24,
+                25,
+                27,
+                29,
                 32,
-                33,
-                36,
+                35
+              ],
+              [
+                15,
                 40,
-                46
+                42,
+                43,
+                46,
+                49
               ]
             ],
             "pairs": [],
@@ -3735,8 +3630,12 @@
                 35
               ],
               [
+                8,
+                25
+              ],
+              [
                 32,
-                41
+                40
               ],
               [
                 15,
@@ -3755,16 +3654,8 @@
                 4
               ],
               [
-                20,
-                47
-              ],
-              [
-                9,
-                26
-              ],
-              [
-                12,
-                40
+                30,
+                41
               ],
               [
                 33,
@@ -3772,7 +3663,11 @@
               ],
               [
                 14,
-                25
+                47
+              ],
+              [
+                12,
+                39
               ]
             ],
             "cost": 300
@@ -3791,8 +3686,12 @@
                 35
               ],
               [
+                8,
+                25
+              ],
+              [
                 32,
-                41
+                40
               ],
               [
                 15,
@@ -3811,16 +3710,8 @@
                 4
               ],
               [
-                20,
-                47
-              ],
-              [
-                9,
-                26
-              ],
-              [
-                12,
-                40
+                30,
+                41
               ],
               [
                 33,
@@ -3828,7 +3719,11 @@
               ],
               [
                 14,
-                25
+                47
+              ],
+              [
+                12,
+                39
               ]
             ],
             "cost": 300
@@ -3838,54 +3733,54 @@
             "name": "隨機 2 正票＋8 二合（對照）",
             "lotto": [
               [
-                8,
-                24,
-                29,
-                33,
-                35,
-                44
+                7,
+                9,
+                28,
+                31,
+                41,
+                46
               ],
               [
-                3,
-                11,
-                15,
-                21,
-                40,
-                47
+                10,
+                14,
+                19,
+                26,
+                27,
+                40
               ]
             ],
             "pairs": [
               [
-                34,
-                37
+                38,
+                49
               ],
               [
-                17,
-                39
-              ],
-              [
-                26,
-                43
-              ],
-              [
-                2,
-                46
-              ],
-              [
-                7,
-                45
-              ],
-              [
-                5,
-                16
-              ],
-              [
-                23,
+                22,
                 48
               ],
               [
-                25,
-                31
+                23,
+                32
+              ],
+              [
+                5,
+                30
+              ],
+              [
+                21,
+                35
+              ],
+              [
+                3,
+                25
+              ],
+              [
+                34,
+                43
+              ],
+              [
+                12,
+                42
               ]
             ],
             "cost": 300
@@ -3896,52 +3791,52 @@
             "lotto": [],
             "pairs": [
               [
-                19,
-                46
-              ],
-              [
-                24,
-                27
-              ],
-              [
                 18,
-                35
+                20
               ],
               [
-                41,
-                43
-              ],
-              [
-                22,
-                40
-              ],
-              [
-                2,
-                16
-              ],
-              [
-                13,
-                37
-              ],
-              [
-                15,
-                38
+                7,
+                19
               ],
               [
                 11,
+                42
+              ],
+              [
+                32,
+                41
+              ],
+              [
+                35,
+                40
+              ],
+              [
+                1,
+                6
+              ],
+              [
+                9,
+                24
+              ],
+              [
+                15,
+                30
+              ],
+              [
+                25,
+                43
+              ],
+              [
+                10,
+                47
+              ],
+              [
+                4,
                 17
               ],
               [
-                6,
-                29
-              ],
-              [
-                47,
-                48
-              ],
-              [
                 14,
-                23
+                49
               ]
             ],
             "cost": 300
@@ -3951,20 +3846,20 @@
             "name": "舊配置",
             "lotto": [
               [
+                3,
                 11,
-                15,
                 25,
+                27,
                 35,
-                40,
-                48
+                40
               ],
               [
-                3,
                 13,
                 14,
+                15,
                 23,
-                27,
-                32
+                32,
+                48
               ]
             ],
             "pairs": [
@@ -4008,20 +3903,20 @@
             "name": "冷門化 2 正票＋8 二合",
             "lotto": [
               [
+                3,
                 11,
-                15,
                 25,
+                27,
                 35,
-                40,
-                48
+                40
               ],
               [
-                3,
+                4,
                 13,
-                14,
+                15,
                 23,
-                27,
-                32
+                32,
+                48
               ]
             ],
             "pairs": [
@@ -4030,16 +3925,20 @@
                 38
               ],
               [
-                20,
-                47
+                21,
+                39
               ],
               [
-                9,
-                26
+                24,
+                33
               ],
               [
                 12,
                 16
+              ],
+              [
+                14,
+                43
               ],
               [
                 18,
@@ -4050,12 +3949,8 @@
                 41
               ],
               [
-                33,
-                43
-              ],
-              [
-                4,
-                8
+                8,
+                47
               ]
             ],
             "cost": 300
@@ -4101,8 +3996,13 @@
             "id": "shadow_drag3_ge4_12P",
             "name": "三期拖牌二合",
             "line_hits": [],
-            "winning_pairs": [],
-            "payout": 0
+            "winning_pairs": [
+              [
+                8,
+                25
+              ]
+            ],
+            "payout": 1250
           },
           {
             "id": "shadow_drag3_ge4_relabel_12P",
@@ -4116,10 +4016,10 @@
             "name": "拖牌補滿 6 注",
             "line_hits": [
               1,
-              2,
-              1,
+              0,
               1,
               0,
+              1,
               0
             ],
             "winning_pairs": [],
@@ -4130,8 +4030,9 @@
             "name": "拖牌正票",
             "line_hits": [
               1,
-              2,
-              1
+              0,
+              1,
+              0
             ],
             "winning_pairs": [],
             "payout": 0
@@ -4154,7 +4055,7 @@
             "id": "shadow_random_2L8P",
             "name": "隨機 2 正票＋8 二合（對照）",
             "line_hits": [
-              2,
+              1,
               1
             ],
             "winning_pairs": [],
@@ -4164,20 +4065,15 @@
             "id": "shadow_random_pairs_12P",
             "name": "隨機二合 12 組（對照）",
             "line_hits": [],
-            "winning_pairs": [
-              [
-                7,
-                12
-              ]
-            ],
-            "payout": 1250
+            "winning_pairs": [],
+            "payout": 0
           },
           {
             "id": "shadow_top12_inside",
             "name": "舊配置",
             "line_hits": [
-              1,
-              1
+              2,
+              0
             ],
             "winning_pairs": [],
             "payout": 0
@@ -4186,7 +4082,7 @@
             "id": "shadow_unpopular_2L8P",
             "name": "冷門化 2 正票＋8 二合",
             "line_hits": [
-              1,
+              2,
               0
             ],
             "winning_pairs": [],
@@ -4194,6 +4090,26 @@
           }
         ],
         "recent": [
+          {
+            "date": "20261211",
+            "payouts": {
+              "top12_event_driven_300": 0,
+              "shadow_drag14_excltail": 0,
+              "shadow_drag14_excltail_relabel": 0,
+              "shadow_drag14_inter": 0,
+              "shadow_drag14_inter_relabel": 0,
+              "shadow_drag3_ge4_12P": 1250,
+              "shadow_drag3_ge4_relabel_12P": 0,
+              "shadow_drag_fill_v1": 0,
+              "shadow_drag_main_v1": 0,
+              "shadow_event_driven": 0,
+              "shadow_pairs_only_12P": 0,
+              "shadow_random_2L8P": 0,
+              "shadow_random_pairs_12P": 0,
+              "shadow_top12_inside": 0,
+              "shadow_unpopular_2L8P": 0
+            }
+          },
           {
             "date": "20261208",
             "payouts": {
@@ -4361,20 +4277,6 @@
               "shadow_top12_inside": 0,
               "shadow_unpopular_2L8P": 0
             }
-          },
-          {
-            "date": "20261106",
-            "payouts": {
-              "top12_event_driven_300": 0,
-              "shadow_drag_fill_v1": 0,
-              "shadow_drag_main_v1": 0,
-              "shadow_event_driven": 0,
-              "shadow_pairs_only_12P": 0,
-              "shadow_random_2L8P": 0,
-              "shadow_random_pairs_12P": 1250,
-              "shadow_top12_inside": 0,
-              "shadow_unpopular_2L8P": 0
-            }
           }
         ],
         "baseline": {
@@ -4395,7 +4297,7 @@
       ],
       "special_label": "特別號",
       "status": "ok",
-      "generated_at": "2026-12-11T22:00:02+08:00",
+      "generated_at": "2026-12-11T23:00:02+08:00",
       "data_cutoff": "20261210",
       "next_draw": {
         "date": "20261212",
@@ -4863,7 +4765,7 @@
         "每日"
       ],
       "status": "ok",
-      "generated_at": "2026-12-11T22:00:02+08:00",
+      "generated_at": "2026-12-11T23:00:02+08:00",
       "data_cutoff": "20261210",
       "next_draw": null,
       "latest_draw": null,
