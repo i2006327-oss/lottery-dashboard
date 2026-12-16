@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T00:30:02+08:00",
+  "generated_at": "2026-12-16T19:00:08+08:00",
   "games": [
     {
       "game_id": "cash539",
@@ -14,7 +14,7 @@
         "週六"
       ],
       "status": "ok",
-      "generated_at": "2026-12-16T00:30:02+08:00",
+      "generated_at": "2026-12-16T19:00:08+08:00",
       "data_cutoff": "20261215",
       "next_draw": {
         "date": "20261216",
@@ -759,8 +759,8 @@
         "note": "重播研究，非前瞻"
       },
       "pipeline": {
-        "last_run": "2026-12-16T00:10:01+08:00",
-        "stage": "predraw",
+        "last_run": "2026-12-16T18:30:00+08:00",
+        "stage": "check",
         "status": "ok"
       },
       "purchase": {
@@ -1073,7 +1073,7 @@
       ],
       "special_label": "第二區",
       "status": "ok",
-      "generated_at": "2026-12-16T00:30:02+08:00",
+      "generated_at": "2026-12-16T19:00:08+08:00",
       "data_cutoff": "20261214",
       "next_draw": {
         "date": "20261217",
@@ -2839,7 +2839,7 @@
       ],
       "special_label": "特別號",
       "status": "ok",
-      "generated_at": "2026-12-16T00:30:02+08:00",
+      "generated_at": "2026-12-16T19:00:08+08:00",
       "data_cutoff": "20261215",
       "next_draw": {
         "date": "20261218",
@@ -4454,10 +4454,10 @@
       ],
       "special_label": "特別號",
       "status": "ok",
-      "generated_at": "2026-12-16T00:30:02+08:00",
-      "data_cutoff": "20261212",
+      "generated_at": "2026-12-16T19:00:08+08:00",
+      "data_cutoff": "20261215",
       "next_draw": {
-        "date": "20261215",
+        "date": "20261217",
         "period": null,
         "sealed": true,
         "tracks": [
@@ -4509,37 +4509,72 @@
         "expected_at": null
       },
       "latest_draw": {
-        "date": "20261212",
-        "period": "26/131",
+        "date": "20261215",
+        "period": "26/132",
         "numbers": [
-          4,
-          13,
-          18,
-          36,
-          39,
-          47
+          5,
+          12,
+          23,
+          26,
+          45,
+          46
         ],
-        "special": 11,
+        "special": 13,
         "settlements": [
           {
             "track": "正式 30 特別號",
             "kind": "special30",
             "role": "formal",
             "cost": 300,
-            "payout": 0,
+            "payout": 480,
             "hits": [
               0
             ],
             "hit_numbers": [],
             "winning_pairs": [],
-            "prizes": [],
-            "special_hit": false,
+            "prizes": [
+              "特別號命中"
+            ],
+            "special_hit": true,
             "scheduled_date": null
           }
         ],
         "settlement_status": "settled"
       },
       "recent": [
+        {
+          "date": "20261215",
+          "period": "26/132",
+          "numbers": [
+            5,
+            12,
+            23,
+            26,
+            45,
+            46
+          ],
+          "special": 13,
+          "settlements": [
+            {
+              "track": "正式 30 特別號",
+              "kind": "special30",
+              "role": "formal",
+              "cost": 300,
+              "payout": 480,
+              "hits": [
+                0
+              ],
+              "hit_numbers": [],
+              "winning_pairs": [],
+              "prizes": [
+                "特別號命中"
+              ],
+              "special_hit": true,
+              "scheduled_date": null
+            }
+          ],
+          "settlement_status": "settled"
+        },
         {
           "date": "20261212",
           "period": "26/131",
@@ -4824,54 +4859,13 @@
             }
           ],
           "settlement_status": "settled"
-        },
-        {
-          "date": "20261117",
-          "period": "26/122",
-          "numbers": [
-            4,
-            7,
-            18,
-            30,
-            42,
-            45
-          ],
-          "special": 36,
-          "settlements": [
-            {
-              "track": "正式 K8 路由（eligible；不代表統計優勢）",
-              "kind": "k8",
-              "role": "formal",
-              "cost": 300,
-              "payout": 720,
-              "hits": [
-                2
-              ],
-              "hit_numbers": [
-                4,
-                7
-              ],
-              "winning_pairs": [
-                [
-                  4,
-                  7
-                ]
-              ],
-              "prizes": [
-                "二星 ×1"
-              ],
-              "special_hit": false,
-              "scheduled_date": null
-            }
-          ],
-          "settlement_status": "settled"
         }
       ],
       "metrics": {
-        "cutoff": "20261212",
+        "cutoff": "20261215",
         "windows": {},
         "random_baseline": {},
-        "note": "前瞻正式帳本 38 張（截止 20261212）：成本 11400、回收 6960、淨 ROI -38.9%；無重播研究指標。"
+        "note": "前瞻正式帳本 39 張（截止 20261215）：成本 11700、回收 7440、淨 ROI -36.4%；無重播研究指標。"
       },
       "mark6_research": {
         "by_kind": {
@@ -4885,29 +4879,29 @@
             "expected_pair_wins": 11.071428571428571
           },
           "special30": {
-            "tickets": 7,
-            "cost": 2100,
-            "payout": 1440,
-            "special_hits": 3,
-            "expected_special_hits": 4.285714285714286
+            "tickets": 8,
+            "cost": 2400,
+            "payout": 1920,
+            "special_hits": 4,
+            "expected_special_hits": 4.8979591836734695
           }
         },
-        "tickets": 38,
-        "cost": 11400,
-        "payout": 6960,
-        "profit": -4440,
-        "roi": -0.3894736842105263,
+        "tickets": 39,
+        "cost": 11700,
+        "payout": 7440,
+        "profit": -4260,
+        "roi": -0.3641025641025641,
         "pair_wins": 7,
         "expected_pair_wins": 11.071428571428571,
-        "special_hits": 4,
-        "expected_special_hits": 5.551020408163265,
-        "paid_draws": 11,
-        "cutoff": "20261212"
+        "special_hits": 5,
+        "expected_special_hits": 6.163265306122449,
+        "paid_draws": 12,
+        "cutoff": "20261215"
       },
       "pipeline": {
-        "last_run": "2026-12-15T22:00:56.681016+08:00",
+        "last_run": "2026-12-16T10:07:40.146692+08:00",
         "stage": "production",
-        "status": "blocked_single_source"
+        "status": "ok"
       }
     },
     {
@@ -4918,7 +4912,7 @@
         "每日"
       ],
       "status": "ok",
-      "generated_at": "2026-12-16T00:30:02+08:00",
+      "generated_at": "2026-12-16T19:00:08+08:00",
       "data_cutoff": "20261215",
       "next_draw": null,
       "latest_draw": null,
