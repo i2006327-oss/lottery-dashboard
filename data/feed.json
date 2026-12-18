@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T23:00:02+08:00",
+  "generated_at": "2026-12-19T00:30:17+08:00",
   "games": [
     {
       "game_id": "cash539",
@@ -14,16 +14,96 @@
         "週六"
       ],
       "status": "ok",
-      "generated_at": "2026-12-18T23:00:02+08:00",
+      "generated_at": "2026-12-19T00:30:17+08:00",
       "data_cutoff": "20261218",
       "next_draw": {
         "date": "20261219",
         "period": null,
-        "sealed": false,
-        "tracks": [],
-        "state": "scheduled",
-        "expected_at": "20261219 00:10",
-        "total_cost": 0
+        "sealed": true,
+        "tracks": [
+          {
+            "name": "正式 C2J2",
+            "role": "formal",
+            "tickets": [
+              [
+                11,
+                12,
+                16,
+                32,
+                33
+              ],
+              [
+                2,
+                5,
+                10,
+                25,
+                39
+              ]
+            ],
+            "cost": 100
+          },
+          {
+            "name": "高ANY觀察",
+            "role": "observe",
+            "tickets": [
+              [
+                5,
+                10,
+                14,
+                30,
+                39
+              ],
+              [
+                11,
+                12,
+                25,
+                29,
+                32
+              ]
+            ],
+            "cost": 100
+          },
+          {
+            "name": "樂合二合",
+            "role": "lehe_2he",
+            "tickets": [
+              [
+                5,
+                11
+              ],
+              [
+                14,
+                29
+              ],
+              [
+                30,
+                33
+              ],
+              [
+                4,
+                7
+              ],
+              [
+                8,
+                12
+              ],
+              [
+                17,
+                20
+              ],
+              [
+                23,
+                32
+              ]
+            ],
+            "cost": 175,
+            "bet_type": "2he",
+            "copies": 1
+          }
+        ],
+        "total_cost": 275,
+        "state": "ready",
+        "expected_at": null
       },
       "latest_draw": {
         "date": "20261218",
@@ -664,95 +744,42 @@
         "note": "重播研究，非前瞻"
       },
       "pipeline": {
-        "last_run": "2026-12-18T22:35:00+08:00",
-        "stage": "postdraw",
+        "last_run": "2026-12-19T00:10:00+08:00",
+        "stage": "predraw",
         "status": "ok"
       },
       "purchase": {
         "date": "20261219",
-        "status": "pending",
-        "tracks": [],
-        "paper_only": [],
-        "total_amount": null,
-        "monthly_profit": null,
-        "loss_limit": null,
-        "expected_at": "20261219 00:10",
-        "preview": {
-          "target": "20261219",
-          "preview": true,
-          "source_draw": {
-            "date": "20261218",
-            "numbers": [
-              3,
-              6,
-              9,
-              16,
-              21
-            ]
-          },
-          "pairs": [
-            [
-              5,
-              11
+        "status": "buy",
+        "tracks": [
+          {
+            "name": "二合",
+            "track": "lehe_2he",
+            "count": 2,
+            "pairs": [
+              [
+                5,
+                11
+              ],
+              [
+                14,
+                29
+              ]
             ],
-            [
-              14,
-              29
-            ],
-            [
-              30,
-              33
-            ],
-            [
-              4,
-              7
-            ],
-            [
-              8,
-              12
-            ],
-            [
-              17,
-              20
-            ],
-            [
-              23,
-              32
-            ]
-          ],
-          "buy_pairs": [
-            [
-              5,
-              11
-            ],
-            [
-              14,
-              29
-            ]
-          ],
-          "copies": 1,
-          "drag_counts": {
-            "4": 1,
-            "5": 2,
-            "7": 1,
-            "8": 1,
-            "11": 2,
-            "12": 1,
-            "14": 2,
-            "17": 1,
-            "20": 1,
-            "23": 1,
-            "29": 2,
-            "30": 2,
-            "32": 1,
-            "33": 2
-          },
-          "planned_status": "buy",
-          "planned_amount": 50,
-          "prize_per_pair_twd": 1125,
-          "note": "預覽，非正式推薦；正式推薦包於開獎日 00:10 產生，入帳以正式推薦包為準",
-          "generated_at": "2026-12-18T22:35:11+08:00"
-        }
+            "amount": 50.0,
+            "copies": 1
+          }
+        ],
+        "paper_only": [
+          "formal",
+          "high_any"
+        ],
+        "total_amount": 50.0,
+        "monthly_profit": -800.0,
+        "loss_limit": 6000.0,
+        "monthly_used_units": 32,
+        "monthly_remaining_units": 12,
+        "monthly_stopped_after_hit": false
       },
       "actual_pnl": {
         "status": "ok",
@@ -942,14 +969,82 @@
       },
       "promotions": {
         "status": "unavailable",
-        "cutoff": "20261218",
+        "cutoff": "20261219",
         "activities": []
       },
       "alerts": [],
       "paper_league_f": {
-        "status": "unavailable",
-        "latest": null,
-        "editions": []
+        "status": "ok",
+        "latest": {
+          "target": "20261219",
+          "method_top4": {
+            "v4": [
+              5,
+              11,
+              14,
+              29
+            ],
+            "hot30": [
+              39,
+              32,
+              30,
+              12
+            ],
+            "last_plus_hot": [
+              21,
+              39,
+              6,
+              9
+            ]
+          },
+          "resonance_numbers": [
+            39
+          ],
+          "pairs": [
+            [
+              5,
+              11
+            ],
+            [
+              14,
+              29
+            ]
+          ],
+          "removed_pairs": [],
+          "winning_bets": null
+        },
+        "editions": [
+          {
+            "edition": "5",
+            "first_half": {
+              "periods": 9,
+              "groups": 5,
+              "winning_bets": 0,
+              "cost": 125,
+              "payout": 0,
+              "roi_percent": 0.0,
+              "single_tail_p": 1.0
+            },
+            "second_half": {
+              "periods": 10,
+              "groups": 9,
+              "winning_bets": 0,
+              "cost": 225,
+              "payout": 0,
+              "roi_percent": 0.0,
+              "single_tail_p": 1.0
+            },
+            "total": {
+              "periods": 19,
+              "groups": 14,
+              "winning_bets": 0,
+              "cost": 350,
+              "payout": 0,
+              "roi_percent": 0.0,
+              "single_tail_p": 1.0
+            }
+          }
+        ]
       }
     },
     {
@@ -962,7 +1057,7 @@
       ],
       "special_label": "第二區",
       "status": "ok",
-      "generated_at": "2026-12-18T23:00:02+08:00",
+      "generated_at": "2026-12-19T00:30:17+08:00",
       "data_cutoff": "20261217",
       "next_draw": {
         "date": "20261221",
@@ -2735,7 +2830,7 @@
       ],
       "special_label": "特別號",
       "status": "ok",
-      "generated_at": "2026-12-18T23:00:02+08:00",
+      "generated_at": "2026-12-19T00:30:17+08:00",
       "data_cutoff": "20261218",
       "next_draw": {
         "date": "20261222",
@@ -4286,7 +4381,7 @@
       ],
       "special_label": "特別號",
       "status": "ok",
-      "generated_at": "2026-12-18T23:00:02+08:00",
+      "generated_at": "2026-12-19T00:30:17+08:00",
       "data_cutoff": "20261217",
       "next_draw": {
         "date": "20261219",
@@ -4746,98 +4841,98 @@
         "每日"
       ],
       "status": "ok",
-      "generated_at": "2026-12-18T23:00:02+08:00",
-      "data_cutoff": "20261217",
+      "generated_at": "2026-12-19T00:30:17+08:00",
+      "data_cutoff": "20261218",
       "next_draw": null,
       "latest_draw": null,
       "recent": [],
       "metrics": {
-        "cutoff": "20261217",
+        "cutoff": "20261218",
         "windows": {},
         "random_baseline": {},
         "note": "詳見賓果研究區塊"
       },
       "pipeline": {
-        "last_run": "20261217",
+        "last_run": "20261218",
         "stage": "每日補資料與核對",
         "status": "ok"
       },
       "bingo_research": {
-        "days": 139,
+        "days": 140,
         "daily_check": {
-          "date": "20261217",
+          "date": "20261218",
           "ok": true,
           "anomalies": 0,
           "promo_positive": false
         },
         "latest": {
-          "term": 115071253,
+          "term": 115071456,
           "numbers": [
-            3,
             7,
-            12,
-            20,
+            10,
+            14,
+            15,
+            16,
+            19,
+            21,
+            22,
+            25,
+            26,
             30,
+            32,
+            33,
             34,
             37,
-            40,
             49,
-            51,
-            52,
-            53,
-            56,
-            57,
-            58,
-            61,
+            59,
             64,
-            69,
             71,
-            79
+            75
           ],
-          "super": 79,
-          "high_low": null,
+          "super": 25,
+          "high_low": "小",
           "odd_even": null
         },
         "recent_super": [
           {
-            "term": 115071253,
-            "super": 79
+            "term": 115071456,
+            "super": 25
           },
           {
-            "term": 115071252,
-            "super": 34
+            "term": 115071455,
+            "super": 9
           },
           {
-            "term": 115071251,
-            "super": 70
+            "term": 115071454,
+            "super": 65
           },
           {
-            "term": 115071250,
+            "term": 115071453,
+            "super": 4
+          },
+          {
+            "term": 115071452,
+            "super": 55
+          },
+          {
+            "term": 115071451,
+            "super": 6
+          },
+          {
+            "term": 115071450,
             "super": 52
           },
           {
-            "term": 115071249,
-            "super": 38
+            "term": 115071449,
+            "super": 45
           },
           {
-            "term": 115071248,
-            "super": 68
+            "term": 115071448,
+            "super": 64
           },
           {
-            "term": 115071247,
-            "super": 5
-          },
-          {
-            "term": 115071246,
-            "super": 70
-          },
-          {
-            "term": 115071245,
-            "super": 67
-          },
-          {
-            "term": 115071244,
-            "super": 80
+            "term": 115071447,
+            "super": 14
           }
         ],
         "verdict": {
