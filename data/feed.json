@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T00:30:02+08:00",
+  "generated_at": "2026-12-23T19:00:10+08:00",
   "games": [
     {
       "game_id": "cash539",
@@ -14,7 +14,7 @@
         "週六"
       ],
       "status": "ok",
-      "generated_at": "2026-12-23T00:30:02+08:00",
+      "generated_at": "2026-12-23T19:00:10+08:00",
       "data_cutoff": "20261222",
       "next_draw": {
         "date": "20261223",
@@ -750,8 +750,8 @@
         "note": "重播研究，非前瞻"
       },
       "pipeline": {
-        "last_run": "2026-12-23T00:10:00+08:00",
-        "stage": "predraw",
+        "last_run": "2026-12-23T18:30:01+08:00",
+        "stage": "check",
         "status": "ok"
       },
       "purchase": {
@@ -791,24 +791,40 @@
         "status": "ok",
         "month": "202612",
         "monthly": {
-          "periods": 18,
-          "cost": 900.0,
+          "periods": 20,
+          "cost": 1000.0,
           "gross_return": 0.0,
           "net_return": 0.0,
-          "profit": -900.0,
-          "pending_periods": 0,
-          "pending_cost": 0.0
+          "profit": -1000.0,
+          "pending_periods": 1,
+          "pending_cost": 50.0
         },
         "all_time": {
-          "periods": 74,
-          "cost": 9850.0,
+          "periods": 76,
+          "cost": 9950.0,
           "gross_return": 5600.0,
           "net_return": 5600.0,
-          "profit": -4250.0,
-          "pending_periods": 0,
-          "pending_cost": 0.0
+          "profit": -4350.0,
+          "pending_periods": 1,
+          "pending_cost": 50.0
         },
         "recent": [
+          {
+            "date": "20261223",
+            "source": "sealed",
+            "cost": 50.0,
+            "pending": true,
+            "gross": 0.0,
+            "net": 0.0
+          },
+          {
+            "date": "20261222",
+            "source": "sealed",
+            "cost": 50.0,
+            "pending": false,
+            "gross": 0.0,
+            "net": 0.0
+          },
           {
             "date": "20261221",
             "source": "sealed",
@@ -952,26 +968,10 @@
             "pending": false,
             "gross": 0.0,
             "net": 0.0
-          },
-          {
-            "date": "20261125",
-            "source": "preview",
-            "cost": 50.0,
-            "pending": false,
-            "gross": 0.0,
-            "net": 0.0
-          },
-          {
-            "date": "20261124",
-            "source": "sealed",
-            "cost": 50.0,
-            "pending": false,
-            "gross": 0.0,
-            "net": 0.0
           }
         ],
-        "monthly_used_units": 36,
-        "monthly_remaining_units": 8
+        "monthly_used_units": 40,
+        "monthly_remaining_units": 4
       },
       "promotions": {
         "status": "unavailable",
@@ -1064,7 +1064,7 @@
       ],
       "special_label": "第二區",
       "status": "ok",
-      "generated_at": "2026-12-23T00:30:02+08:00",
+      "generated_at": "2026-12-23T19:00:10+08:00",
       "data_cutoff": "20261221",
       "next_draw": {
         "date": "20261224",
@@ -2844,7 +2844,7 @@
       ],
       "special_label": "特別號",
       "status": "ok",
-      "generated_at": "2026-12-23T00:30:02+08:00",
+      "generated_at": "2026-12-23T19:00:10+08:00",
       "data_cutoff": "20261222",
       "next_draw": {
         "date": "20261225",
@@ -4437,7 +4437,7 @@
       ],
       "special_label": "特別號",
       "status": "ok",
-      "generated_at": "2026-12-23T00:30:02+08:00",
+      "generated_at": "2026-12-23T19:00:10+08:00",
       "data_cutoff": "20261222",
       "next_draw": {
         "date": "20261224",
@@ -4886,7 +4886,7 @@
         "cutoff": "20261222"
       },
       "pipeline": {
-        "last_run": "2026-12-22T22:00:41.166398+08:00",
+        "last_run": "2026-12-23T10:09:08.620120+08:00",
         "stage": "production",
         "status": "ok"
       }
@@ -4899,7 +4899,7 @@
         "每日"
       ],
       "status": "ok",
-      "generated_at": "2026-12-23T00:30:02+08:00",
+      "generated_at": "2026-12-23T19:00:10+08:00",
       "data_cutoff": "20261222",
       "next_draw": null,
       "latest_draw": null,
