@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T23:00:03+08:00",
+  "generated_at": "2026-12-27T00:30:02+08:00",
   "games": [
     {
       "game_id": "cash539",
@@ -14,7 +14,7 @@
         "週六"
       ],
       "status": "ok",
-      "generated_at": "2026-12-26T23:00:03+08:00",
+      "generated_at": "2026-12-27T00:30:02+08:00",
       "data_cutoff": "20261226",
       "next_draw": {
         "date": "20261228",
@@ -949,7 +949,7 @@
       ],
       "special_label": "第二區",
       "status": "ok",
-      "generated_at": "2026-12-26T23:00:03+08:00",
+      "generated_at": "2026-12-27T00:30:02+08:00",
       "data_cutoff": "20261221",
       "next_draw": {
         "date": "20261224",
@@ -2729,7 +2729,7 @@
       ],
       "special_label": "特別號",
       "status": "ok",
-      "generated_at": "2026-12-26T23:00:03+08:00",
+      "generated_at": "2026-12-27T00:30:02+08:00",
       "data_cutoff": "20261225",
       "next_draw": {
         "date": "20261229",
@@ -4356,7 +4356,7 @@
       ],
       "special_label": "特別號",
       "status": "ok",
-      "generated_at": "2026-12-26T23:00:03+08:00",
+      "generated_at": "2026-12-27T00:30:02+08:00",
       "data_cutoff": "20261224",
       "next_draw": {
         "date": "20261226",
@@ -4818,98 +4818,98 @@
         "每日"
       ],
       "status": "ok",
-      "generated_at": "2026-12-26T23:00:03+08:00",
-      "data_cutoff": "20261225",
+      "generated_at": "2026-12-27T00:30:02+08:00",
+      "data_cutoff": "20261226",
       "next_draw": null,
       "latest_draw": null,
       "recent": [],
       "metrics": {
-        "cutoff": "20261225",
+        "cutoff": "20261226",
         "windows": {},
         "random_baseline": {},
         "note": "詳見賓果研究區塊"
       },
       "pipeline": {
-        "last_run": "20261225",
+        "last_run": "20261226",
         "stage": "每日補資料與核對",
         "status": "ok"
       },
       "bingo_research": {
-        "days": 147,
+        "days": 148,
         "daily_check": {
-          "date": "20261225",
+          "date": "20261226",
           "ok": true,
           "anomalies": 0,
           "promo_positive": false
         },
         "latest": {
-          "term": 115072877,
+          "term": 115073080,
           "numbers": [
-            1,
-            9,
-            14,
+            4,
             15,
             17,
+            18,
             21,
-            23,
+            24,
             27,
-            31,
             33,
-            41,
-            46,
+            45,
+            48,
             50,
             54,
-            57,
+            55,
             58,
-            68,
-            71,
-            72,
-            80
+            59,
+            60,
+            65,
+            66,
+            73,
+            78
           ],
-          "super": 41,
+          "super": 17,
           "high_low": null,
           "odd_even": null
         },
         "recent_super": [
           {
-            "term": 115072877,
-            "super": 41
+            "term": 115073080,
+            "super": 17
           },
           {
-            "term": 115072876,
-            "super": 15
+            "term": 115073079,
+            "super": 50
           },
           {
-            "term": 115072875,
+            "term": 115073078,
             "super": 57
           },
           {
-            "term": 115072874,
-            "super": 21
+            "term": 115073077,
+            "super": 65
           },
           {
-            "term": 115072873,
-            "super": 19
+            "term": 115073076,
+            "super": 61
           },
           {
-            "term": 115072872,
-            "super": 20
+            "term": 115073075,
+            "super": 7
           },
           {
-            "term": 115072871,
-            "super": 1
+            "term": 115073074,
+            "super": 53
           },
           {
-            "term": 115072870,
-            "super": 23
-          },
-          {
-            "term": 115072869,
-            "super": 13
-          },
-          {
-            "term": 115072868,
+            "term": 115073073,
             "super": 67
+          },
+          {
+            "term": 115073072,
+            "super": 35
+          },
+          {
+            "term": 115073071,
+            "super": 53
           }
         ],
         "verdict": {
