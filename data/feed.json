@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T22:00:02+08:00",
+  "generated_at": "2026-12-28T23:00:03+08:00",
   "games": [
     {
       "game_id": "cash539",
@@ -14,134 +14,54 @@
         "週六"
       ],
       "status": "ok",
-      "generated_at": "2026-12-28T22:00:02+08:00",
-      "data_cutoff": "20261226",
+      "generated_at": "2026-12-28T23:00:03+08:00",
+      "data_cutoff": "20261228",
       "next_draw": {
-        "date": "20261228",
+        "date": "20261229",
         "period": null,
-        "sealed": true,
-        "tracks": [
-          {
-            "name": "正式 C2J2",
-            "role": "formal",
-            "tickets": [
-              [
-                4,
-                12,
-                22,
-                30,
-                38
-              ],
-              [
-                11,
-                20,
-                28,
-                35,
-                39
-              ]
-            ],
-            "cost": 100
-          },
-          {
-            "name": "高ANY觀察",
-            "role": "observe",
-            "tickets": [
-              [
-                6,
-                7,
-                16,
-                36,
-                38
-              ],
-              [
-                19,
-                20,
-                30,
-                34,
-                39
-              ]
-            ],
-            "cost": 100
-          },
-          {
-            "name": "樂合二合",
-            "role": "lehe_2he",
-            "tickets": [
-              [
-                34,
-                39
-              ],
-              [
-                2,
-                38
-              ],
-              [
-                4,
-                5
-              ],
-              [
-                6,
-                10
-              ],
-              [
-                14,
-                15
-              ],
-              [
-                16,
-                19
-              ],
-              [
-                26,
-                27
-              ],
-              [
-                30,
-                36
-              ]
-            ],
-            "cost": 200,
-            "bet_type": "2he",
-            "copies": 1
-          }
-        ],
-        "total_cost": 300,
-        "state": "ready",
-        "expected_at": null
+        "sealed": false,
+        "tracks": [],
+        "state": "scheduled",
+        "expected_at": "20261229 00:10",
+        "total_cost": 0
       },
       "latest_draw": {
-        "date": "20261226",
+        "date": "20261228",
         "period": null,
         "numbers": [
-          7,
-          25,
-          27,
-          30,
-          34
+          4,
+          10,
+          22,
+          24,
+          38
         ],
         "settlements": [
           {
             "track": "正式 C2J2",
             "role": "formal",
             "hits": [
-              1,
+              3,
               0
             ],
             "hit_numbers": [
-              7
+              4,
+              22,
+              38
             ],
-            "payout": 0,
+            "payout": 300,
             "cost": 100,
-            "net_payout": 0.0
+            "net_payout": 300.0
           },
           {
             "track": "高ANY觀察",
             "role": "observe",
             "hits": [
-              0,
+              1,
               0
             ],
-            "hit_numbers": [],
+            "hit_numbers": [
+              38
+            ],
             "payout": 0,
             "cost": 100,
             "net_payout": 0.0
@@ -154,12 +74,66 @@
             ],
             "hit_numbers": [],
             "payout": 0,
-            "cost": 250,
+            "cost": 200,
             "net_payout": 0.0
           }
         ]
       },
       "recent": [
+        {
+          "date": "20261228",
+          "period": null,
+          "numbers": [
+            4,
+            10,
+            22,
+            24,
+            38
+          ],
+          "settlements": [
+            {
+              "track": "正式 C2J2",
+              "role": "formal",
+              "hits": [
+                3,
+                0
+              ],
+              "hit_numbers": [
+                4,
+                22,
+                38
+              ],
+              "payout": 300,
+              "cost": 100,
+              "net_payout": 300.0
+            },
+            {
+              "track": "高ANY觀察",
+              "role": "observe",
+              "hits": [
+                1,
+                0
+              ],
+              "hit_numbers": [
+                38
+              ],
+              "payout": 0,
+              "cost": 100,
+              "net_payout": 0.0
+            },
+            {
+              "track": "樂合二合",
+              "role": "lehe_2he",
+              "hits": [
+                0
+              ],
+              "hit_numbers": [],
+              "payout": 0,
+              "cost": 200,
+              "net_payout": 0.0
+            }
+          ]
+        },
         {
           "date": "20261226",
           "period": null,
@@ -614,60 +588,6 @@
               "net_payout": 0.0
             }
           ]
-        },
-        {
-          "date": "20261216",
-          "period": null,
-          "numbers": [
-            27,
-            30,
-            34,
-            38,
-            39
-          ],
-          "settlements": [
-            {
-              "track": "正式 C2J2",
-              "role": "formal",
-              "hits": [
-                0,
-                1
-              ],
-              "hit_numbers": [
-                39
-              ],
-              "payout": 0,
-              "cost": 100,
-              "net_payout": 0.0
-            },
-            {
-              "track": "高ANY觀察",
-              "role": "observe",
-              "hits": [
-                1,
-                2
-              ],
-              "hit_numbers": [
-                30,
-                38,
-                39
-              ],
-              "payout": 50,
-              "cost": 100,
-              "net_payout": 50.0
-            },
-            {
-              "track": "樂合二合",
-              "role": "lehe_2he",
-              "hits": [
-                0
-              ],
-              "hit_numbers": [],
-              "payout": 0,
-              "cost": 225,
-              "net_payout": 0.0
-            }
-          ]
         }
       ],
       "metrics": {
@@ -738,25 +658,86 @@
         "note": "重播研究，非前瞻"
       },
       "pipeline": {
-        "last_run": "2026-12-28T21:35:01+08:00",
+        "last_run": "2026-12-28T22:35:01+08:00",
         "stage": "postdraw",
-        "status": "failed"
+        "status": "ok"
       },
       "purchase": {
-        "date": "20261228",
-        "status": "normal_month_cap_reached",
+        "date": "20261229",
+        "status": "pending",
         "tracks": [],
-        "paper_only": [
-          "formal",
-          "high_any",
-          "lehe_2he"
-        ],
-        "total_amount": 0.0,
-        "monthly_profit": -1100.0,
-        "loss_limit": 6000.0,
-        "monthly_used_units": 44,
-        "monthly_remaining_units": 0,
-        "monthly_stopped_after_hit": false
+        "paper_only": [],
+        "total_amount": null,
+        "monthly_profit": null,
+        "loss_limit": null,
+        "expected_at": "20261229 00:10",
+        "preview": {
+          "target": "20261229",
+          "preview": true,
+          "source_draw": {
+            "date": "20261228",
+            "numbers": [
+              4,
+              10,
+              22,
+              24,
+              38
+            ]
+          },
+          "pairs": [
+            [
+              6,
+              36
+            ],
+            [
+              7,
+              19
+            ],
+            [
+              2,
+              5
+            ],
+            [
+              20,
+              22
+            ],
+            [
+              23,
+              25
+            ],
+            [
+              26,
+              34
+            ],
+            [
+              38,
+              39
+            ]
+          ],
+          "buy_pairs": [],
+          "copies": 1,
+          "drag_counts": {
+            "2": 1,
+            "5": 1,
+            "6": 3,
+            "7": 2,
+            "19": 2,
+            "20": 1,
+            "22": 1,
+            "23": 1,
+            "25": 1,
+            "26": 1,
+            "34": 1,
+            "36": 3,
+            "38": 1,
+            "39": 1
+          },
+          "planned_status": "normal_month_cap_reached",
+          "planned_amount": 0,
+          "prize_per_pair_twd": 1125,
+          "note": "預覽，非正式推薦；正式推薦包於開獎日 00:10 產生，入帳以正式推薦包為準",
+          "generated_at": "2026-12-28T22:35:27+08:00"
+        }
       },
       "actual_pnl": {
         "status": "ok",
@@ -949,84 +930,11 @@
         "cutoff": "20261228",
         "activities": []
       },
-      "alerts": [
-        "pipeline_failed"
-      ],
+      "alerts": [],
       "paper_league_f": {
-        "status": "ok",
-        "latest": {
-          "target": "20261228",
-          "method_top4": {
-            "v4": [
-              39,
-              34,
-              38,
-              2
-            ],
-            "hot30": [
-              39,
-              12,
-              30,
-              32
-            ],
-            "last_plus_hot": [
-              30,
-              34,
-              7,
-              39
-            ]
-          },
-          "resonance_numbers": [
-            30,
-            34,
-            39
-          ],
-          "pairs": [
-            [
-              2,
-              38
-            ]
-          ],
-          "removed_pairs": [
-            [
-              34,
-              39
-            ]
-          ],
-          "winning_bets": null
-        },
-        "editions": [
-          {
-            "edition": "5",
-            "first_half": {
-              "periods": 13,
-              "groups": 9,
-              "winning_bets": 0,
-              "cost": 225,
-              "payout": 0,
-              "roi_percent": 0.0,
-              "single_tail_p": 1.0
-            },
-            "second_half": {
-              "periods": 13,
-              "groups": 16,
-              "winning_bets": 0,
-              "cost": 400,
-              "payout": 0,
-              "roi_percent": 0.0,
-              "single_tail_p": 1.0
-            },
-            "total": {
-              "periods": 26,
-              "groups": 25,
-              "winning_bets": 0,
-              "cost": 625,
-              "payout": 0,
-              "roi_percent": 0.0,
-              "single_tail_p": 1.0
-            }
-          }
-        ]
+        "status": "unavailable",
+        "latest": null,
+        "editions": []
       }
     },
     {
@@ -1039,11 +947,11 @@
       ],
       "special_label": "第二區",
       "status": "ok",
-      "generated_at": "2026-12-28T22:00:02+08:00",
-      "data_cutoff": "20261221",
+      "generated_at": "2026-12-28T23:00:03+08:00",
+      "data_cutoff": "20261228",
       "next_draw": {
-        "date": "20261224",
-        "period": "115000103",
+        "date": "20261231",
+        "period": "115000105",
         "sealed": true,
         "tracks": [
           {
@@ -1052,25 +960,12 @@
             "tickets": [
               {
                 "main": [
-                  5,
-                  6,
                   7,
-                  29,
-                  35,
-                  38
-                ],
-                "special": [
-                  2
-                ]
-              },
-              {
-                "main": [
                   9,
-                  16,
-                  21,
-                  26,
-                  35,
-                  37
+                  18,
+                  19,
+                  23,
+                  26
                 ],
                 "special": [
                   6
@@ -1078,15 +973,28 @@
               },
               {
                 "main": [
-                  9,
+                  6,
                   14,
-                  23,
-                  27,
-                  31,
-                  33
+                  21,
+                  25,
+                  29,
+                  35
                 ],
                 "special": [
                   3
+                ]
+              },
+              {
+                "main": [
+                  6,
+                  8,
+                  14,
+                  15,
+                  17,
+                  37
+                ],
+                "special": [
+                  2
                 ]
               }
             ],
@@ -1098,12 +1006,12 @@
             "tickets": [
               {
                 "main": [
+                  6,
                   9,
                   14,
-                  19,
-                  26,
-                  35,
-                  37
+                  28,
+                  29,
+                  36
                 ],
                 "special": [
                   2
@@ -1111,25 +1019,25 @@
               },
               {
                 "main": [
-                  11,
-                  17,
+                  5,
+                  8,
+                  13,
+                  15,
                   21,
-                  23,
-                  30,
-                  32
+                  23
                 ],
                 "special": [
-                  6
+                  3
                 ]
               },
               {
                 "main": [
-                  7,
-                  8,
-                  19,
-                  22,
-                  23,
-                  28
+                  15,
+                  18,
+                  29,
+                  31,
+                  35,
+                  37
                 ],
                 "special": [
                   8
@@ -1144,38 +1052,38 @@
             "tickets": [
               {
                 "main": [
-                  10,
-                  13,
-                  18,
-                  26,
-                  34,
-                  36
-                ],
-                "special": [
-                  8
-                ]
-              },
-              {
-                "main": [
-                  5,
-                  22,
-                  25,
-                  30,
-                  32,
+                  17,
+                  19,
+                  21,
+                  31,
+                  33,
                   37
                 ],
                 "special": [
-                  1
+                  4
                 ]
               },
               {
                 "main": [
-                  6,
+                  10,
                   12,
                   15,
-                  19,
-                  27,
-                  33
+                  18,
+                  23,
+                  36
+                ],
+                "special": [
+                  3
+                ]
+              },
+              {
+                "main": [
+                  1,
+                  7,
+                  14,
+                  25,
+                  35,
+                  38
                 ],
                 "special": [
                   5
@@ -1190,12 +1098,12 @@
             "tickets": [
               {
                 "main": [
+                  6,
                   9,
-                  11,
-                  18,
+                  25,
+                  26,
                   31,
-                  37,
-                  38
+                  35
                 ],
                 "special": [
                   2
@@ -1203,11 +1111,11 @@
               },
               {
                 "main": [
-                  3,
                   7,
+                  17,
                   18,
                   19,
-                  33,
+                  29,
                   37
                 ],
                 "special": [
@@ -1216,15 +1124,15 @@
               },
               {
                 "main": [
-                  1,
-                  2,
-                  17,
-                  28,
-                  29,
-                  36
+                  6,
+                  8,
+                  12,
+                  14,
+                  23,
+                  37
                 ],
                 "special": [
-                  3
+                  1
                 ]
               }
             ],
@@ -1235,134 +1143,170 @@
         "expected_at": null
       },
       "latest_draw": {
-        "date": "20261221",
-        "period": "115000102",
+        "date": "20261228",
+        "period": "115000104",
         "numbers": [
-          9,
-          13,
-          18,
-          20,
-          31,
-          32
+          6,
+          16,
+          19,
+          23,
+          28,
+          36
         ],
-        "special": 6,
-        "settlements": [
-          {
-            "track": "V7",
-            "role": "observe",
-            "hits": [
-              1,
-              0,
-              0
-            ],
-            "hit_numbers": [
-              9
-            ],
-            "prizes": [
-              "1+1 普獎 100 元",
-              "0+0",
-              "0+0"
-            ],
-            "payout": 100,
-            "cost": 0,
-            "winning_tickets": 1,
-            "special_hit": true,
-            "evidence": {
-              "kind": "快照",
-              "source": "115000102",
-              "generated_at": "2026-12-17T22:15:10+08:00"
-            }
-          },
-          {
-            "track": "V5.2.1",
-            "role": "observe",
-            "hits": [
-              1,
-              1,
-              1
-            ],
-            "hit_numbers": [
-              9,
-              18,
-              31
-            ],
-            "prizes": [
-              "1+0",
-              "1+1 普獎 100 元",
-              "1+0"
-            ],
-            "payout": 100,
-            "cost": 0,
-            "winning_tickets": 1,
-            "special_hit": true,
-            "evidence": {
-              "kind": "快照",
-              "source": "115000102_PLV521_115000077_15031b5e1f0e",
-              "generated_at": "2026-12-17T22:12:46+08:00"
-            }
-          },
-          {
-            "track": "V6",
-            "role": "observe",
-            "hits": [
-              2,
-              0,
-              3
-            ],
-            "hit_numbers": [
-              9,
-              13,
-              18,
-              20,
-              31
-            ],
-            "prizes": [
-              "2+0",
-              "0+0",
-              "3+0 玖獎 100 元"
-            ],
-            "payout": 100,
-            "cost": 0,
-            "winning_tickets": 1,
-            "special_hit": false,
-            "evidence": {
-              "kind": "快照",
-              "source": "powerlotto_v6_tracker",
-              "generated_at": "2026-12-17T22:15:06+08:00"
-            }
-          },
-          {
-            "track": "Joint",
-            "role": "observe",
-            "hits": [
-              1,
-              1,
-              1
-            ],
-            "hit_numbers": [
-              9,
-              18,
-              31
-            ],
-            "prizes": [
-              "1+0",
-              "1+0",
-              "1+0"
-            ],
-            "payout": 0,
-            "cost": 0,
-            "winning_tickets": 0,
-            "special_hit": false,
-            "evidence": {
-              "kind": "快照",
-              "source": "115000102",
-              "generated_at": "2026-12-17T22:15:09.072000+08:00"
-            }
-          }
-        ],
-        "strategy_status": {}
+        "special": 5,
+        "settlements": [],
+        "strategy_status": {
+          "V7": "尚無事前紀錄",
+          "V5.2.1": "尚無事前紀錄",
+          "V6": "尚無事前紀錄",
+          "Joint": "尚無事前紀錄"
+        }
       },
       "recent": [
+        {
+          "date": "20261228",
+          "period": "115000104",
+          "numbers": [
+            6,
+            16,
+            19,
+            23,
+            28,
+            36
+          ],
+          "special": 5,
+          "settlements": [],
+          "strategy_status": {
+            "V7": "尚無事前紀錄",
+            "V5.2.1": "尚無事前紀錄",
+            "V6": "尚無事前紀錄",
+            "Joint": "尚無事前紀錄"
+          }
+        },
+        {
+          "date": "20261224",
+          "period": "115000103",
+          "numbers": [
+            5,
+            8,
+            13,
+            15,
+            19,
+            24
+          ],
+          "special": 1,
+          "settlements": [
+            {
+              "track": "V7",
+              "role": "observe",
+              "hits": [
+                1,
+                0,
+                0
+              ],
+              "hit_numbers": [
+                5
+              ],
+              "prizes": [
+                "1+0",
+                "0+0",
+                "0+0"
+              ],
+              "payout": 0,
+              "cost": 0,
+              "winning_tickets": 0,
+              "special_hit": false,
+              "evidence": {
+                "kind": "快照",
+                "source": "115000103",
+                "generated_at": "2026-12-21T22:15:32+08:00"
+              }
+            },
+            {
+              "track": "V5.2.1",
+              "role": "observe",
+              "hits": [
+                1,
+                0,
+                2
+              ],
+              "hit_numbers": [
+                8,
+                19
+              ],
+              "prizes": [
+                "1+0",
+                "0+0",
+                "2+0"
+              ],
+              "payout": 0,
+              "cost": 0,
+              "winning_tickets": 0,
+              "special_hit": false,
+              "evidence": {
+                "kind": "快照",
+                "source": "115000103_PLV521_115000077_15031b5e1f0e",
+                "generated_at": "2026-12-21T22:13:02+08:00"
+              }
+            },
+            {
+              "track": "V6",
+              "role": "observe",
+              "hits": [
+                1,
+                1,
+                2
+              ],
+              "hit_numbers": [
+                5,
+                13,
+                15,
+                19
+              ],
+              "prizes": [
+                "1+0",
+                "1+1 普獎 100 元",
+                "2+0"
+              ],
+              "payout": 100,
+              "cost": 0,
+              "winning_tickets": 1,
+              "special_hit": true,
+              "evidence": {
+                "kind": "快照",
+                "source": "powerlotto_v6_tracker",
+                "generated_at": "2026-12-21T22:15:28+08:00"
+              }
+            },
+            {
+              "track": "Joint",
+              "role": "observe",
+              "hits": [
+                0,
+                1,
+                0
+              ],
+              "hit_numbers": [
+                19
+              ],
+              "prizes": [
+                "0+0",
+                "1+0",
+                "0+0"
+              ],
+              "payout": 0,
+              "cost": 0,
+              "winning_tickets": 0,
+              "special_hit": false,
+              "evidence": {
+                "kind": "快照",
+                "source": "115000103",
+                "generated_at": "2026-12-21T22:15:31.465318+08:00"
+              }
+            }
+          ],
+          "strategy_status": {}
+        },
         {
           "date": "20261221",
           "period": "115000102",
@@ -2376,253 +2320,6 @@
             }
           ],
           "strategy_status": {}
-        },
-        {
-          "date": "20261123",
-          "period": "115000094",
-          "numbers": [
-            2,
-            14,
-            16,
-            24,
-            26,
-            29
-          ],
-          "special": 7,
-          "settlements": [
-            {
-              "track": "V7",
-              "role": "observe",
-              "hits": [
-                1,
-                0,
-                1
-              ],
-              "hit_numbers": [
-                26,
-                29
-              ],
-              "prizes": [
-                "1+0",
-                "0+0",
-                "1+0"
-              ],
-              "payout": 0,
-              "cost": 0,
-              "winning_tickets": 0,
-              "special_hit": false,
-              "evidence": {
-                "kind": "快照",
-                "source": "115000094",
-                "generated_at": "2026-11-19T22:13:12+08:00"
-              }
-            },
-            {
-              "track": "V5.2.1",
-              "role": "observe",
-              "hits": [
-                2,
-                0,
-                1
-              ],
-              "hit_numbers": [
-                24,
-                26,
-                29
-              ],
-              "prizes": [
-                "2+0",
-                "0+0",
-                "1+0"
-              ],
-              "payout": 0,
-              "cost": 0,
-              "winning_tickets": 0,
-              "special_hit": false,
-              "evidence": {
-                "kind": "快照",
-                "source": "115000094_PLV521_115000077_15031b5e1f0e",
-                "generated_at": "2026-11-19T22:11:39+08:00"
-              }
-            },
-            {
-              "track": "V6",
-              "role": "observe",
-              "hits": [
-                0,
-                1,
-                0
-              ],
-              "hit_numbers": [
-                16
-              ],
-              "prizes": [
-                "0+0",
-                "1+0",
-                "0+0"
-              ],
-              "payout": 0,
-              "cost": 0,
-              "winning_tickets": 0,
-              "special_hit": false,
-              "evidence": {
-                "kind": "快照",
-                "source": "powerlotto_v6_tracker",
-                "generated_at": "2026-11-19T22:13:10+08:00"
-              }
-            },
-            {
-              "track": "Joint",
-              "role": "observe",
-              "hits": [
-                1,
-                1,
-                0
-              ],
-              "hit_numbers": [
-                24,
-                29
-              ],
-              "prizes": [
-                "1+0",
-                "1+0",
-                "0+0"
-              ],
-              "payout": 0,
-              "cost": 0,
-              "winning_tickets": 0,
-              "special_hit": false,
-              "evidence": {
-                "kind": "快照",
-                "source": "115000094",
-                "generated_at": "2026-11-19T22:13:11.952497+08:00"
-              }
-            }
-          ],
-          "strategy_status": {}
-        },
-        {
-          "date": "20261119",
-          "period": "115000093",
-          "numbers": [
-            1,
-            12,
-            13,
-            18,
-            30,
-            33
-          ],
-          "special": 3,
-          "settlements": [
-            {
-              "track": "V7",
-              "role": "observe",
-              "hits": [
-                0,
-                0,
-                0
-              ],
-              "hit_numbers": [],
-              "prizes": [
-                "0+0",
-                "0+0",
-                "0+1"
-              ],
-              "payout": 0,
-              "cost": 0,
-              "winning_tickets": 0,
-              "special_hit": true,
-              "evidence": {
-                "kind": "快照",
-                "source": "115000093",
-                "generated_at": "2026-11-16T22:13:23+08:00"
-              }
-            },
-            {
-              "track": "V5.2.1",
-              "role": "observe",
-              "hits": [
-                0,
-                2,
-                0
-              ],
-              "hit_numbers": [
-                18,
-                33
-              ],
-              "prizes": [
-                "0+0",
-                "2+0",
-                "0+1"
-              ],
-              "payout": 0,
-              "cost": 0,
-              "winning_tickets": 0,
-              "special_hit": true,
-              "evidence": {
-                "kind": "快照",
-                "source": "115000093_PLV521_115000077_15031b5e1f0e",
-                "generated_at": "2026-11-16T22:11:50+08:00"
-              }
-            },
-            {
-              "track": "V6",
-              "role": "observe",
-              "hits": [
-                2,
-                2,
-                1
-              ],
-              "hit_numbers": [
-                1,
-                12,
-                13,
-                18,
-                30
-              ],
-              "prizes": [
-                "2+0",
-                "2+0",
-                "1+0"
-              ],
-              "payout": 0,
-              "cost": 0,
-              "winning_tickets": 0,
-              "special_hit": false,
-              "evidence": {
-                "kind": "快照",
-                "source": "powerlotto_v6_tracker",
-                "generated_at": "2026-11-16T22:13:21+08:00"
-              }
-            },
-            {
-              "track": "Joint",
-              "role": "observe",
-              "hits": [
-                0,
-                1,
-                0
-              ],
-              "hit_numbers": [
-                1
-              ],
-              "prizes": [
-                "0+0",
-                "1+0",
-                "0+0"
-              ],
-              "payout": 0,
-              "cost": 0,
-              "winning_tickets": 0,
-              "special_hit": false,
-              "evidence": {
-                "kind": "快照",
-                "source": "115000093",
-                "generated_at": "2026-11-16T22:13:22.645132+08:00"
-              }
-            }
-          ],
-          "strategy_status": {}
         }
       ],
       "metrics": {
@@ -2632,8 +2329,8 @@
         "note": "無可安全公開且附截止日的指標"
       },
       "pipeline": {
-        "last_run": "2026/12/22  6:30:12.14",
-        "stage": "延遲重試",
+        "last_run": "2026/12/28 22:17:33.58",
+        "stage": "開獎後更新",
         "status": "ok"
       },
       "powerlotto_research": {
@@ -2672,14 +2369,15 @@
               "115000099",
               "115000100",
               "115000101",
-              "115000102"
+              "115000102",
+              "115000103"
             ],
-            "draws": 25,
+            "draws": 26,
             "winning_tickets": 10,
-            "tickets": 75,
+            "tickets": 78,
             "payout": 1200,
-            "hypothetical_cost": 7500,
-            "profit": -6300,
+            "hypothetical_cost": 7800,
+            "profit": -6600,
             "evidence_types": [
               "快照"
             ]
@@ -2711,14 +2409,15 @@
               "115000099",
               "115000100",
               "115000101",
-              "115000102"
+              "115000102",
+              "115000103"
             ],
-            "draws": 25,
+            "draws": 26,
             "winning_tickets": 5,
-            "tickets": 75,
+            "tickets": 78,
             "payout": 600,
-            "hypothetical_cost": 7500,
-            "profit": -6900,
+            "hypothetical_cost": 7800,
+            "profit": -7200,
             "evidence_types": [
               "封存副本",
               "快照"
@@ -2753,14 +2452,15 @@
               "115000099",
               "115000100",
               "115000101",
-              "115000102"
+              "115000102",
+              "115000103"
             ],
-            "draws": 27,
-            "winning_tickets": 8,
-            "tickets": 81,
-            "payout": 900,
-            "hypothetical_cost": 8100,
-            "profit": -7200,
+            "draws": 28,
+            "winning_tickets": 9,
+            "tickets": 84,
+            "payout": 1000,
+            "hypothetical_cost": 8400,
+            "profit": -7400,
             "evidence_types": [
               "快照"
             ]
@@ -2794,14 +2494,15 @@
               "115000099",
               "115000100",
               "115000101",
-              "115000102"
+              "115000102",
+              "115000103"
             ],
-            "draws": 27,
+            "draws": 28,
             "winning_tickets": 8,
-            "tickets": 81,
+            "tickets": 84,
             "payout": 1000,
-            "hypothetical_cost": 8100,
-            "profit": -7100,
+            "hypothetical_cost": 8400,
+            "profit": -7400,
             "evidence_types": [
               "快照"
             ]
@@ -2819,7 +2520,7 @@
       ],
       "special_label": "特別號",
       "status": "ok",
-      "generated_at": "2026-12-28T22:00:02+08:00",
+      "generated_at": "2026-12-28T23:00:03+08:00",
       "data_cutoff": "20261225",
       "next_draw": {
         "date": "20261229",
@@ -4446,7 +4147,7 @@
       ],
       "special_label": "特別號",
       "status": "ok",
-      "generated_at": "2026-12-28T22:00:02+08:00",
+      "generated_at": "2026-12-28T23:00:03+08:00",
       "data_cutoff": "20261227",
       "next_draw": {
         "date": "20261229",
@@ -4910,7 +4611,7 @@
         "每日"
       ],
       "status": "ok",
-      "generated_at": "2026-12-28T22:00:02+08:00",
+      "generated_at": "2026-12-28T23:00:03+08:00",
       "data_cutoff": "20261227",
       "next_draw": null,
       "latest_draw": null,
