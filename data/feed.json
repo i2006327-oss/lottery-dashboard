@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T00:30:02+08:00",
+  "generated_at": "2026-12-28T19:00:40+08:00",
   "games": [
     {
       "game_id": "cash539",
@@ -14,7 +14,7 @@
         "週六"
       ],
       "status": "ok",
-      "generated_at": "2026-12-28T00:30:02+08:00",
+      "generated_at": "2026-12-28T19:00:40+08:00",
       "data_cutoff": "20261226",
       "next_draw": {
         "date": "20261228",
@@ -738,8 +738,8 @@
         "note": "重播研究，非前瞻"
       },
       "pipeline": {
-        "last_run": "2026-12-28T00:10:01+08:00",
-        "stage": "predraw",
+        "last_run": "2026-12-28T18:30:01+08:00",
+        "stage": "check",
         "status": "ok"
       },
       "purchase": {
@@ -1037,7 +1037,7 @@
       ],
       "special_label": "第二區",
       "status": "ok",
-      "generated_at": "2026-12-28T00:30:02+08:00",
+      "generated_at": "2026-12-28T19:00:40+08:00",
       "data_cutoff": "20261221",
       "next_draw": {
         "date": "20261224",
@@ -2817,7 +2817,7 @@
       ],
       "special_label": "特別號",
       "status": "ok",
-      "generated_at": "2026-12-28T00:30:02+08:00",
+      "generated_at": "2026-12-28T19:00:40+08:00",
       "data_cutoff": "20261225",
       "next_draw": {
         "date": "20261229",
@@ -4444,7 +4444,7 @@
       ],
       "special_label": "特別號",
       "status": "ok",
-      "generated_at": "2026-12-28T00:30:02+08:00",
+      "generated_at": "2026-12-28T19:00:40+08:00",
       "data_cutoff": "20261227",
       "next_draw": {
         "date": "20261229",
@@ -4895,7 +4895,7 @@
         "cutoff": "20261227"
       },
       "pipeline": {
-        "last_run": "2026-12-27T22:54:39.090823+08:00",
+        "last_run": "2026-12-28T10:07:45.504896+08:00",
         "stage": "production",
         "status": "ok"
       }
@@ -4908,7 +4908,7 @@
         "每日"
       ],
       "status": "ok",
-      "generated_at": "2026-12-28T00:30:02+08:00",
+      "generated_at": "2026-12-28T19:00:40+08:00",
       "data_cutoff": "20261227",
       "next_draw": null,
       "latest_draw": null,
