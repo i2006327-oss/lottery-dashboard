@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T19:00:02+08:00",
+  "generated_at": "2027-01-01T22:00:02+08:00",
   "games": [
     {
       "game_id": "cash539",
@@ -14,7 +14,7 @@
         "週六"
       ],
       "status": "ok",
-      "generated_at": "2027-01-01T19:00:02+08:00",
+      "generated_at": "2027-01-01T22:00:02+08:00",
       "data_cutoff": "20261231",
       "next_draw": {
         "date": "20270101",
@@ -743,9 +743,9 @@
         "note": "重播研究，非前瞻"
       },
       "pipeline": {
-        "last_run": "2027-01-01T18:30:00+08:00",
-        "stage": "check",
-        "status": "ok"
+        "last_run": "2027-01-01T21:37:57+08:00",
+        "stage": "postdraw",
+        "status": "failed"
       },
       "purchase": {
         "date": "20270101",
@@ -784,24 +784,32 @@
         "status": "ok",
         "month": "202701",
         "monthly": {
-          "periods": 0,
-          "cost": 0.0,
+          "periods": 1,
+          "cost": 50.0,
           "gross_return": 0.0,
           "net_return": 0.0,
-          "profit": 0.0,
-          "pending_periods": 0,
-          "pending_cost": 0.0
+          "profit": -50.0,
+          "pending_periods": 1,
+          "pending_cost": 50.0
         },
         "all_time": {
-          "periods": 78,
-          "cost": 10050.0,
+          "periods": 79,
+          "cost": 10100.0,
           "gross_return": 5600.0,
           "net_return": 5600.0,
-          "profit": -4450.0,
-          "pending_periods": 0,
-          "pending_cost": 0.0
+          "profit": -4500.0,
+          "pending_periods": 1,
+          "pending_cost": 50.0
         },
         "recent": [
+          {
+            "date": "20270101",
+            "source": "sealed",
+            "cost": 50.0,
+            "pending": true,
+            "gross": 0.0,
+            "net": 0.0
+          },
           {
             "date": "20261225",
             "source": "sealed",
@@ -953,23 +961,19 @@
             "pending": false,
             "gross": 0.0,
             "net": 0.0
-          },
-          {
-            "date": "20261203",
-            "source": "sealed",
-            "cost": 50.0,
-            "pending": false,
-            "gross": 0.0,
-            "net": 0.0
           }
-        ]
+        ],
+        "monthly_used_units": 2,
+        "monthly_remaining_units": 42
       },
       "promotions": {
         "status": "unavailable",
         "cutoff": "20270101",
         "activities": []
       },
-      "alerts": [],
+      "alerts": [
+        "pipeline_failed"
+      ],
       "paper_league_f": {
         "status": "ok",
         "latest": {
@@ -1055,7 +1059,7 @@
       ],
       "special_label": "第二區",
       "status": "ok",
-      "generated_at": "2027-01-01T19:00:02+08:00",
+      "generated_at": "2027-01-01T22:00:02+08:00",
       "data_cutoff": "20261231",
       "next_draw": {
         "date": "20270104",
@@ -2719,7 +2723,7 @@
       ],
       "special_label": "特別號",
       "status": "ok",
-      "generated_at": "2027-01-01T19:00:02+08:00",
+      "generated_at": "2027-01-01T22:00:02+08:00",
       "data_cutoff": "20261229",
       "next_draw": {
         "date": "20270101",
@@ -4295,7 +4299,7 @@
       ],
       "special_label": "特別號",
       "status": "ok",
-      "generated_at": "2027-01-01T19:00:02+08:00",
+      "generated_at": "2027-01-01T22:00:02+08:00",
       "data_cutoff": "20261227",
       "next_draw": {
         "date": "20261229",
@@ -4759,7 +4763,7 @@
         "每日"
       ],
       "status": "ok",
-      "generated_at": "2027-01-01T19:00:02+08:00",
+      "generated_at": "2027-01-01T22:00:02+08:00",
       "data_cutoff": "20261231",
       "next_draw": null,
       "latest_draw": null,
